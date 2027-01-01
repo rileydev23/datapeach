@@ -34,6 +34,8 @@ WizardStyle=modern
 ; Closes a running DataPeach before replacing it (the app also exits by itself when it updates).
 CloseApplications=force
 RestartApplications=no
+; Tells the Explorer to read the icons again: after an update it kept showing the old one on the desktop and the taskbar.
+ChangesAssociations=yes
 
 [Languages]
 Name: "es"; MessagesFile: "compiler:Languages\Spanish.isl"

@@ -1,6 +1,6 @@
 # Sistema de diseño de DataPeach
 
-<!-- peach-hijo: DISENO v1.0 -->
+<!-- peach-hijo: DISENO v1.1 -->
 > DataPeach comparte su sistema de diseño con las demás apps Peach (GitPeach, TextPeach, RestPeach): mismos
 > colores, componentes, atajos y tono, para que pasar de una a otra no cueste nada. Este documento aplica esas
 > reglas a DataPeach y agrega lo propio, marcado como **Propio de DataPeach**. Si cambias algo que también afecta
@@ -233,7 +233,7 @@ Unidad base de 2 px; valores habituales 2, 4, 6, 8, 10, 12, 14, 18.
 | Etiqueta de entorno (`Border.envtag`) | `CornerRadius=3`, `Padding="5,0"`, 10 px SemiBold. |
 | `GridSplitter` | 4 px, `#3a3c42`. |
 
-Esquinas: 3 px controles, 4 px tarjetas, 0 en segmentos y pestañas. Sin sombras ni degradados (salvo el logo).
+Esquinas: 3 px controles, 4 px tarjetas, 0 en segmentos y pestañas. Sin sombras ni degradados.
 
 ---
 
@@ -532,9 +532,11 @@ Atajos comunes a todas las apps Peach (no se reutilizan para otra cosa) y los pr
   un cambio, `▶` ejecutar, `⚿` clave primaria, `⏎` salto de línea en una celda, `›_` consola. Letras: `S` esquema,
   `T` tabla, `V` vista, `c` columna, `ƒ` función, `k` palabra clave, `D` base de datos, `▤` carpeta del árbol;
   `~ + −` en el staging.
-- **Logo:** un durazno azul (índigo a la izquierda, celeste a la derecha) con hoja verde y un cilindro de base de
-  datos blanco, con el mismo acabado que los logos de GitPeach y TextPeach. Va en `app.ico`, `icon64.png` y
-  `logo.png` (fondo transparente, recortado al borde del dibujo); se muestra en la barra de título, "Acerca de" y
+- **Logo:** mosaico de 2×2 con barras en tonos azules (`#5cb2ff`, `#3a7df0`, `#2455cf`) y una hoja verde
+  (`#6cc070`) arriba a la derecha: las barras son filas apiladas de una base de datos. Colores planos, sin
+  degradados. Cada app Peach tiene su color y sus piezas para distinguirse en la barra de tareas; la hoja es lo
+  que las une.
+  Va en `app.ico`, `icon64.png` y `logo.png` (fondo transparente); se muestra en la barra de título, "Acerca de" y
   el estado vacío de la Home, **nunca** en la barra de pestañas.
 - El nombre es **DataPeach**, una palabra, con D y P mayúsculas.
 
